@@ -1,0 +1,9 @@
+name: Security Scan
+on:
+  push:
+    branches: [main, master, staging]
+  pull_request:
+jobs:
+  call-sonar:
+    uses: autofintechuk/sec-orchestrator/.github/workflows/sonar-reusable.yml@main
+    secrets: inherit
